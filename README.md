@@ -1,6 +1,8 @@
 # Dad Joke App: From Docker Commands to Docker Compose
 
-A small two-container app that fetches a random dad joke every 30 seconds and serves it on a web page. The app is deliberately simple, because it isn't the point. The point is **how it's run**. The same app is run two ways: by hand with individual `docker` commands, and declaratively with Docker Compose. Side by side, they show exactly what Compose takes off your plate.
+A small two-container app that fetches a random dad joke every 30 seconds and serves it on a web page. The app is deliberately simple, because it isn't the point. The point is **how it's run**. The same app is run in two ways: by hand with individual `docker` commands, and declaratively with Docker Compose. Side by side, they show exactly what Compose takes off your plate.
+
+A thrid way of running the app from a Registry Packege is also given, but it also principlally uses Compose. 
 
 ## The App
 
@@ -64,3 +66,4 @@ Requires Docker with the Compose plugin (`docker compose`), and port 80 free on 
 
 * [`01-manual/`](01-manual/README.md): the manual way, one `docker` command at a time.
 * [`02-compose/`](02-compose/README.md): the same app, defined once in `compose.yaml`.
+* [`03-ghcr/`](03-ghcr/README.md): the same app, run from a published image on ghcr.io, with no build step.
